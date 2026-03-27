@@ -1,0 +1,6 @@
+﻿keys/
+.venv/
+venv/
+.idea/
+__pycache__/
+*.csv
